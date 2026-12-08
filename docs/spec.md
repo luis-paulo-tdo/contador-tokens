@@ -75,7 +75,7 @@ janela de contexto.
 ## Entregas
 1. **MVP (primeira entrega):** H1 e H2 — system prompt opcional, um campo por mensagem (adicionar e
    remover turnos), seleção de modelo, tabela de tokens e custo por turno, total acumulado e o
-   comparativo de R6 como card ("Custo das Perguntas p/ Conversa", com o % a menos); R11 (localStorage) e R12. Critérios: 01, 02, 03, 04, 07,
+   comparativo de R6 como card ("Perguntas / Conversa", com o % a menos); R11 (localStorage) e R12. Critérios: 01, 02, 03, 04, 07,
    09, 10, 11, 12.
 2. **Entrega 2:** H3–H6 — gráficos, janela de contexto e simulação de esquecimento, reordenar turnos,
    conversão para R$, exportar/importar, textos didáticos (R10). Critérios restantes.

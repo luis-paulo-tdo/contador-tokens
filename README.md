@@ -8,7 +8,7 @@ Tudo roda no navegador: sem API, sem chaves e sem enviar texto a lugar nenhum.
 ## O que ele mostra
 
 - **Custo da Conversa:** soma do custo de todos os turnos.
-- **Custo das Perguntas p/ Conversa:** quanto custaria se cada pergunta fosse feita numa conversa nova,
+- **Perguntas / Conversa:** quanto custaria se cada pergunta fosse feita numa conversa nova,
   e quanto isso economiza.
 - **Tokens de Entrada e de Saída:** totais da conversa.
 - **Tabela por turno:** entrada, saída, custo e custo acumulado.
@@ -61,6 +61,13 @@ npm run dev
 
 Abra `http://localhost:5173`. O app também fica disponível para outros aparelhos da mesma rede (celular,
 notebook) em `http://<IP-do-computador>:5173`. O endereço aparece na linha "Network" do terminal.
+
+Para usar no celular, prefira a versão de produção, que é bem mais leve que o modo de desenvolvimento:
+
+```powershell
+npm run build
+npm run preview
+```
 
 Se outro aparelho não conseguir abrir no Windows, libere a porta no firewall só para redes privadas.
 Rode no PowerShell **como administrador**:

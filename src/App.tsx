@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { calcular, estimarTokens, MODELOS, PROVEDORES, provedorDe, RAZAO_PADRAO, type Modelo, type Turno } from './dominio/calculo';
-import { carregar, estadoExemplo, estadoVazio, novoTurno, salvar, type Estado } from './estado';
+import { carregar, estadoVazio, novoTurno, salvar, type Estado } from './estado';
 import { fmtPct, fmtTokens, fmtUSD } from './formato';
 
 const usd = (v: number) => `US$ ${v.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}`;
@@ -65,7 +65,6 @@ export function App() {
           <h1>Contador de Tokens</h1>
         </div>
         <div className="acoes-topo">
-          <button className="sec" onClick={() => setEstado(estadoExemplo())}>Exemplo</button>
           <button className="sec" onClick={() => setEstado(estadoVazio())}>Limpar</button>
         </div>
       </header>
@@ -94,7 +93,7 @@ export function App() {
           <span className="kpi-valor">{fmtUSD(r.custoTotal)}</span>
         </div>
         <div className="kpi">
-          <span className="kpi-rotulo">Custo das Perguntas p/ Conversa</span>
+          <span className="kpi-rotulo">Perguntas / Conversa</span>
           <span className="kpi-valor">{fmtUSD(r.custoSemHistorico)}</span>
           {economia > 0 && <span className="kpi-extra">{fmtPct(economia)} menos</span>}
         </div>
