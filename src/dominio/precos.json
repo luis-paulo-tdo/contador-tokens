@@ -1,0 +1,64 @@
+{
+  "provedores": [
+    {
+      "nome": "Anthropic",
+      "assistente": "Claude",
+      "conferidoEm": "2026-12-08",
+      "fonte": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "nota": ""
+    },
+    {
+      "nome": "xAI",
+      "assistente": "Grok",
+      "conferidoEm": "2026-12-08",
+      "fonte": "https://docs.x.ai/developers/models",
+      "nota": "Preços globais; o endpoint dos EUA da xAI cobra um adicional regional."
+    }
+  ],
+  "modelos": [
+    {
+      "id": "claude-opus-5-5",
+      "provedor": "Anthropic",
+      "rotulo": "Claude Opus 5.5",
+      "janela": 1000000,
+      "faixas": [{ "ateTokens": null, "entrada": 4.0, "saida": 20.0 }]
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "provedor": "Anthropic",
+      "rotulo": "Claude Sonnet 5.5",
+      "janela": 1000000,
+      "faixas": [{ "ateTokens": null, "entrada": 2.0, "saida": 10.0 }]
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "provedor": "Anthropic",
+      "rotulo": "Claude Haiku 5.5",
+      "janela": 1000000,
+      "faixas": [
+        { "ateTokens": 100000, "entrada": 0.1, "saida": 0.5 },
+        { "ateTokens": null, "entrada": 0.5, "saida": 2.5 }
+      ]
+    },
+    {
+      "id": "grok-4.7",
+      "provedor": "xAI",
+      "rotulo": "Grok 4.7",
+      "janela": 500000,
+      "faixas": [
+        { "ateTokens": 199999, "entrada": 2.0, "saida": 6.0 },
+        { "ateTokens": null, "entrada": 4.0, "saida": 12.0 }
+      ]
+    },
+    {
+      "id": "grok-4.3",
+      "provedor": "xAI",
+      "rotulo": "Grok 4.3",
+      "janela": 1000000,
+      "faixas": [
+        { "ateTokens": 199999, "entrada": 1.25, "saida": 2.5 },
+        { "ateTokens": null, "entrada": 2.5, "saida": 5.0 }
+      ]
+    }
+  ]
+}
