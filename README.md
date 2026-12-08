@@ -62,11 +62,12 @@ npm run dev
 Abra `http://localhost:5173`. O app também fica disponível para outros aparelhos da mesma rede (celular,
 notebook) em `http://<IP-do-computador>:5173`. O endereço aparece na linha "Network" do terminal.
 
-Para usar no celular, prefira a versão de produção, que é bem mais leve que o modo de desenvolvimento:
+**Na rede de casa:** com o [Portal Local](../portal-local) instalado, o app abre em
+**http://contadortokens.local**, em qualquer aparelho do Wi-Fi. O portal serve a pasta `dist/`; depois de
+mudar o app, gere o build de novo:
 
 ```powershell
 npm run build
-npm run preview
 ```
 
 Se outro aparelho não conseguir abrir no Windows, libere a porta no firewall só para redes privadas.

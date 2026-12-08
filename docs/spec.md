@@ -68,9 +68,10 @@ janela de contexto.
 - **R11. Privacidade:** tudo roda no navegador; nenhum texto sai do aparelho de quem usa. A conversa atual fica no
   `localStorage` para sobreviver a um recarregamento, com botão "Limpar".
 
-- **R12. Rede local:** o app é servido na rede local (`--host`), para abrir em outros aparelhos da casa
-  (celular, notebook) pelo IP do computador. Uso só em rede doméstica confiável; nada é exposto à
-  internet. A porta é fixa (5173).
+- **R12. Rede local:** na rede de casa o app é aberto em `http://contadortokens.local`, servido pelo
+  `portal-local` a partir da pasta `dist/` (build de produção). O `npm run dev`/`preview` continua na
+  rede pela porta 5173, para desenvolvimento. Uso só em rede doméstica confiável; nada é exposto à
+  internet.
 
 ## Entregas
 1. **MVP (primeira entrega):** H1 e H2 — system prompt opcional, um campo por mensagem (adicionar e
@@ -102,8 +103,8 @@ janela de contexto.
 - **CA-001-10** — Quando inspeciono o tráfego de rede do navegador, então nenhuma requisição externa é
   feita (R11).
 - **CA-001-11** — Quando executo `npm test`, então os testes passam.
-- **CA-001-12** — Com `npm run dev` rodando, quando abro `http://<IP-do-computador>:5173` em outro
-  aparelho da mesma rede, então o app carrega e funciona (R12).
+- **CA-001-12** — Com o `portal-local` rodando e o build gerado, quando abro `http://contadortokens.local`
+  em outro aparelho da mesma rede, então o app carrega e funciona (R12).
 
 ## Fora de escopo
 - Qualquer chamada a API (contagem exata ou geração de texto). Pode virar spec futura se a conta tiver
@@ -140,3 +141,4 @@ Esboço (a confirmar no plano):
 | 2026-12-08 | R6 inclui o system prompt em cada conversa nova |
 | 2026-12-08 | Pedido do usuário: razão fixa em 4 (R1), sem notas explicativas na tela (R8), comparativo como card |
 | 2026-12-08 | Pedido do usuário: título "Contador de Tokens", sem subtítulo; seletor só com o nome do modelo e preços numa legenda abaixo |
+| 2026-12-08 | R12/CA-001-12: acesso na rede pelo `portal-local` em `http://contadortokens.local` |
